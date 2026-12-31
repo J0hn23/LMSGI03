@@ -1,0 +1,100 @@
+<!doctype html>
+	<html lang="ca">
+		<head>
+			<meta charset="UTF-8" />
+			<meta name="viewport" content="width=device-width, initial-scale=1" />
+			<title>Pràctica JavaScript</title>
+			<link rel="stylesheet" href="css/styles.css" />
+		</head>
+		<body>
+			
+
+			<header>
+				<h1 id="Practica_01">Benvingut/da</h1>
+				<h2 id="subtitol">Tasca_03</h2>
+			</header>
+
+			
+		<main>
+		<div class="accions">
+			<section id="ex-llista">
+			<h3>Exercici 1</h3>
+			<ul id="llista-dom">
+			<li>1.1.Comprovació de números parells <button onclick="par()">Inicio</button></li>
+			<li>1.2.Calculadora de descompte <button onclick="descompte()">Inicio</button></li>
+			<li>1.3.Ordenació de tres paraules <button onclick="ordenacio()">Inicio</button></li>
+			<li>1.4.Estació de l'any <button onclick="estació()">Inicio</button></li>
+			<li>1.5.Hora del dia <button onclick="hora()">Inicio</button></li>
+			</ul>
+			
+			</section>
+		</div>
+		<div class="accions">
+			<h3>Exercici2</h3>
+				
+			<p>Cambia el subtitulo <button onclick="cambiaTitulo()">Inicio</button></p>
+			<p>Añade elemento en la lista <button onclick="afageixElement()">Inicio</button></p>
+			<p>Eliminar lista <button onclick="buidaLlista()">Buida Llista</button></p>					<p>Añadir fila en la tabla <button onclick="novaFila()">Nova fila</button></p>
+			</section>
+		</div>
+			 
+		<div class="accions">			
+			<section id="ex-llista"> 
+			<h3>Llista dinàmica</h3> 
+			<ul id="llista-dom"> 
+				<li onclick="mostrar(this)">Element inicial 1</li> 
+				<li onclick="mostrar(this)">Element inicial 2</li> 
+			</ul> 
+		</div>
+
+		<div class="accions">
+			<section id="ex-taula">
+			<h3>Taula dinàmica</h3>
+			<table id="taula-dades">
+				<thead>
+				<tr><th>Descripció</th><th>Valor</th><th>Data</th></tr>
+				</thead>
+				<tbody>
+				<tr><td>Inicial</td><td>7</td><td>01/01/2025</td></tr>
+				</tbody>
+			</table>
+		</div>
+
+				</section>
+			<br>
+
+
+			<div class="accions">
+				<form action="mailto:jonathan.manuel.ortega@paucasesnoves.cat" id="form-registre" 				method="post" name="form-registro" onsubmit="return validar()">
+					<input type="text" id="nomUsuari" placeholder="Nom d'usuari*" /><br>
+					<input type="email" id="emailUsuari" placeholder="Correu electrònic*" />
+					<input type="password" id="pw1" placeholder="Contrasenya*" />
+					<input type="password" id="pw2" placeholder="Repeteix contrasenya*" /><br>
+					<input type="text" id="codiPostal" placeholder="Codi Postal*" />
+					<select id="idioma">
+						<option value="">-- Selecciona idioma* --</option>
+						<option>Català</option>
+						<option>Castellà</option>
+						<option>Anglès</option>
+						<option>Francès</option>
+					</select>
+				<button type="submit" id="btn-registre">Registrar</button>
+				</form>
+				<div id="resultat"></div>	
+
+			</div>
+
+				<div class="accions">
+				<section id="ex-mode">
+				<h3>Mode nit</h3>
+				
+				<p>Modo noche<button onclick="modoNit()">Activar</button></p>
+				</div>
+			</section>
+		</main>
+		<footer>
+			<p>&copy; 2026 Jonathan M. Ortega Bravo</p>
+		</footer>
+			<script src="js/script.js"></script>
+		</body>
+	</html>
